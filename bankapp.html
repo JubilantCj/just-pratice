@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureBank App</title>
+    <link rel="stylesheet" type="text/css" href="bankappcss.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="nav-row">
+                <div class="logo">🏦 SecureBank App</div>
+                <nav>
+                    <a href="#features">Services</a>
+                    <a href="#dashboard">Dashboard</a>
+                    <a href="#transaction">Transactions</a>
+                    <a href="#contact">Support</a>
+                </nav>
+                <div class="button-row">
+                    <button class="btn btn-login">Login</button>
+                    <button class="btn btn-signup">Open Account</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="hero" id="home">
+                <h1>Bank better with SecureBank</h1>
+                <p>Smart banking built around your life. Manage your balance, pay bills, transfer funds, and stay
+                    secure—all from one app.</p>
+            </section>
+
+            <section class="feature-grid" id="features">
+                <div class="feature-card">
+                    <div class="feature-icon">💳</div>
+                    <h3>Smart Cards</h3>
+                    <p>Use virtual or physical cards with instant controls, spending alerts, and rewards built in.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Enhanced Security</h3>
+                    <p>Protect your money with biometric login, two-factor authentication, and fraud monitoring.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Transfers</h3>
+                    <p>Move money quickly between accounts and send payments to friends and family in seconds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Access</h3>
+                    <p>Manage your finances from anywhere with our app, available on iOS and Android devices.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Expense Insights</h3>
+                    <p>Visualize your spending trends and get tailored insights to reach your savings goals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>24/7 Support</h3>
+                    <p>Get help anytime with chat, phone support, and expert financial guidance.</p>
+                </div>
+            </section>
+
+            <section class="dashboard" id="dashboard">
+                <div class="dashboard-panel">
+                    <h2>Account overview</h2>
+                    <div class="account-grid">
+                        <div class="account-card">
+                            <label>Checking Balance</label>
+                            <div class="account-value">$9,720.40</div>
+                        </div>
+                        <div class="account-card">
+                            <label>Savings Balance</label>
+                            <div class="account-value">$17,850.60</div>
+                        </div>
+                        <div class="account-card">
+                            <label>Available Credit</label>
+                            <div class="account-value">$6,200.00</div>
+                        </div>
+                    </div>
+                    <div class="action-grid">
+                        <div class="action-card">Transfer Funds</div>
+                        <div class="action-card">Pay a Bill</div>
+                        <div class="action-card">Deposit Check</div>
+                        <div class="action-card">Lock Card</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dashboard-panel transactions" id="transactions">
+                <h2>Recent activity</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Apr 06, 2026</td>
+                            <td>Subscription Payment</td>
+                            <td>Streaming</td>
+                            <td class="amount negative">-$14.99</td>
+                        </tr>
+                        <tr>
+                            <td>Apr 04, 2026</td>
+                            <td>Salary Deposit</td>
+                            <td>Income</td>
+                            <td class="amount positive">+$3,250.00</td>
+                        </tr>
+                        <tr>
+                            <td>Apr 03, 2026</td>
+                            <td>Transfer to Savings</td>
+                            <td>Transfer</td>
+                            <td class="amount negative">-$750.00</td>
+                        </tr>
+                        <tr>
+                            <td>Apr 02, 2026</td>
+                            <td>Groceries</td>
+                            <td>Food</td>
+                            <td class="amount negative">-$126.75</td>
+                        </tr>
+                        <tr>
+                            <td>Apr 01, 2026</td>
+                            <td>ATM Withdrawal</td>
+                            <td>Cash</td>
+                            <td class="amount negative">-$180.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2026 SecureBank. All rights reserved.</p>
+            <p>
+                <a href="#">Privacy Policy</a> ·
+                <a href="#">Terms of Service</a> ·
+                <a href="#">Contact Support</a>
+            </p>
+            <p>Call us: 1-800-SECURE | Email: support@securebank.com</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                btn.style.opacity = '0.7';
+                setTimeout(() => btn.style.opacity = '1', 180);
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', event => {
+                event.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
